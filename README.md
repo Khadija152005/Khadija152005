@@ -63,4 +63,8 @@
 
 ---
 
+- 🎓 Check out my certifications and coding projects on [freeCodeCamp](https://www.freecodecamp.org/khadijaahmed)
+  
+---
+
 🌟 *Eager to grow, build, and solve real-world problems through code and collaboration!*
